@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy Birthday {{ cfg.nick }} 🎀</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎀</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&family=Dancing+Script:wght@600&display=swap">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head><body>
+<canvas id="fx"></canvas><audio id="bgm" src="{{ url_for('static', filename='audio/bgm.mp4') }}" loop preload="auto"></audio><button id="mus">♪ Music</button>
+<div id="gate"><p id="gSub"></p><h2 id="gName"></h2><button id="open"></button></div>
+<main id="app"></main>
+<script>window.S="{{ url_for('static', filename='') }}";window.CONFIG={{ cfg|tojson }};</script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script></body></html>
